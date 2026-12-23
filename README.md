@@ -1,4 +1,6 @@
-# GPSDO
-Development of a GPS-disciplined oscillator (GPSDO) for use as a precision frequency reference in electronic measurements.
+#GPSDO v2
+Second prototype of the GPSDO project.
 
-Second prototype of the GPSDO project. The main changes from the first prototype were simplifying the power supply circuit, adding a custom frequency calibration circuit, redesigning the frequency divider, and creating a single output stage for generating the lower-frequency outputs.
+This version explored several hardware improvements over the first prototype, including a simplified power supply, a custom frequency calibration circuit, a redesigned frequency divider, and a unified output stage for generating lower-frequency signals.
+
+However, this prototype did not achieve reliable operation and was eventually superseded by GPSDO V3. It is preserved here as part of the project's development history and is not recommended for replication.
