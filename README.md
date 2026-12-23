@@ -1,4 +1,5 @@
 #GPSDO v2
+
 Second prototype of the GPSDO project.
 
 This version explored several hardware improvements over the first prototype, including a simplified power supply, a custom frequency calibration circuit, a redesigned frequency divider, and a unified output stage for generating lower-frequency signals.
